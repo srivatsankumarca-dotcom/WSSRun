@@ -34,7 +34,7 @@ jobs:
       TZ: Asia/Kolkata                 # so date.today() and the folder name use IST
       TABLES: ${{ inputs.tables }}     # blank on scheduled runs = all tables
 
-    steps:
+    steps: 
       - name: Get the code from the repo
         uses: actions/checkout@v4
 
